@@ -1,0 +1,14 @@
+name: powershell-module-template
+id: ari:cloud:compass:eddcc978-84fc-448e-904c-0d4d7a6ccae6:component/dcebf165-b94d-4d6f-a806-e63f9a99f66a/925b3803-32e0-4df8-bb9b-4d8356f7d800
+description: My PowerShell module project template for use with Plaster.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+  - synced-with-jsm
+customFields: null
